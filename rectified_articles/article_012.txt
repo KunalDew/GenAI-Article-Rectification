@@ -1,10 +1,13 @@
 ## iPhone Air arrives as Apple's thinnest and lightest smartphone
 ### Synopsis
-Apple announced the iPhone Air at its “Awe Dropping” event. The iPhone Air is priced from $999 for 256GB and was set for availability from September 19.
+Apple unveiled the iPhone Air at its “Awe Dropping” event. The 256GB model starts at $999, with preorders beginning September 12 and availability from September 19. In India, the starting price is ₹1,19,900.
 
-## iPhone Air weighs around 145g
+## Thin design with Pro-level performance
 ### Design
-The iPhone Air weighs around 145g. It has a 6.5-inch display with a 120Hz ProMotion setup and is powered by the A19 Pro chip. The device comes in Space Black, Cloud White, Light Gold, and Sky Blue.
+The phone measures 5.6mm thick and weighs 165g. Its 6.5-inch ProMotion display supports refresh rates up to 120Hz, and it is powered by the A19 Pro chip. Color options include Space Black, Cloud White, Light Gold, and Sky Blue.
 
-## Camera capabilities
-The iPhone Air has a 48MP Fusion camera. The 18MP selfie camera supports Center Stage.
+## Cameras, battery, and connectivity
+The iPhone Air has a 48MP Fusion camera system with a 12MP telephoto lens, along with an 18MP front camera that supports Center Stage. It is an eSIM-only device. Apple says it provides all-day battery life, with up to 27 hours of video playback, or up to 40 hours when paired with the MagSafe battery.
+
+## Accessories
+Accessories include a MagSafe battery, a MagSafe case, a bumper case, and a cross-body strap.
