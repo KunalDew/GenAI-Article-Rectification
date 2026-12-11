@@ -4,7 +4,7 @@ The heads of major tech companies, including NVIDIA's Jensen Huang, OpenAI's Sam
 
 ## NVIDIA CEO's concerns about UK's AI infrastructure
 ### Infrastructure issues
-NVIDIA's CEO Huang has previously raised concerns about the UK's lack of infrastructure for AI. At the London Tech Week in June, he called the UK "the largest AI ecosystem in the world without its own infrastructure." NVIDIA is currently the world’s leading maker of AI-focused chips.
+NVIDIA's CEO Huang has previously raised concerns about the UK's lack of infrastructure for AI. At the London Tech Week in June, he called the UK "the largest AI ecosystem in the world without its own infrastructure." NVIDIA is currently the world's leading maker of AI-focused chips.
 
 ## OpenAI's agreement with UK government
 ### Investment exploration

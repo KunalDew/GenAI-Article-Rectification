@@ -4,7 +4,7 @@ Signal, the privacy-centric messaging app, has announced a new feature that allo
 
 ## Free and paid backup options
 ### Backup details
-The free tier of Signal's backup plan offers 100GB of storage for text messages and media from the last 45 days. The company claims this should be enough for "even heavy" users as messages are stored after compression. For those needing more than 45 days of media storage, a paid plan at $1.99 per month is available with up to 100GB of storage.
+The free tier of Signal's backup plan offers about 100 MB/100 MiB of storage for text messages and media from the last 45 days. The company claims this should be enough for "even heavy" users as messages are stored after compression. For those needing more than 45 days of media storage, a paid plan at $1.99 per month is available with up to 100GB of storage.
 
 ## How to enable secure backups
 ### Security measures
@@ -12,4 +12,4 @@ The new backup feature, called Secure Backups, can be enabled from the app's set
 
 ## Future plans for cross-platform backups
 ### Expansion strategy
-Currently, the backup feature is available only on the beta version of Signal's iOS app. However, cross-platform availability is coming soon. The company also plans to allow users to save a backup archive wherever they want, and transfer their message history between platforms in the future. This would make Signal a more versatile option for secure messaging across different devices.
+Currently, the backup feature is available only on the beta version of the app on Android. However, cross-platform availability is coming soon. The company also plans to allow users to save a backup archive wherever they want, and transfer their message history between platforms in the future. This would make Signal a more versatile option for secure messaging across different devices.

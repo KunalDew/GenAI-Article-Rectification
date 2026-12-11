@@ -8,7 +8,7 @@ Rimac made a name for itself with electric supercars like the Nevara. However, t
 
 ## Solid-state battery platform and e-axles showcased
 ### Product launch
-At the IAA in Munich this week, Rimac unveiled its latest products. These include a solid-state battery platform that integrates ProLogium cells and Mitsubishi Chemical Group materials. The new battery pack is touted to be lighter, safer, and more energy-dense than today's packs. Rimac also showcased its "SINTEG 300 & 550" single-motor integrated axles with rotor speeds of up to 25,000 rpm and output envelopes from 150–360 kW.
+At the IAA in Munich this week, Rimac unveiled its latest products. These include a solid-state battery platform that integrates ProLogium cells and Mitsubishi Chemical Group materials. The new battery pack is touted to be lighter, safer, and more energy-dense than today's packs. Rimac also showcased its "SINTEG 300 & 550" single-motor integrated axles with rotor speeds up to 25,000 rpm and output envelopes ranging from 1,500–3,600 kW.
 
 ## Dual-motor EDU 550 set for series production
 ### Tech advancements

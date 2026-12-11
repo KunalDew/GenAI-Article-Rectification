@@ -1,4 +1,4 @@
-## Amazon Music now creates personalized playlists for you Every Monday
+## Amazon Music now creates personalized playlists for you every Monday
 ### Synopsis
 Amazon Music has launched a new feature, "Weekly Vibe," to enhance user experience. The innovative tool is being rolled out today for all UK customers, regardless of their subscription tier. It will be available on both iOS and Android devices. The move comes as part of Amazon Music's strategy to take on Spotify's successful AI DJ feature with its own AI-driven capabilities like playlist generation and search assistance.
 

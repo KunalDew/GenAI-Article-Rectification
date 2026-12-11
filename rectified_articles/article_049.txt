@@ -8,11 +8,11 @@ Google has set certain restrictions on the audio file uploads. Free users can up
 
 ## You can upload code folders or GitHub repositories
 ### Upload features
-The Gemini app supports uploading one code folder or one GitHub repository with up to 5,000 files, and a maximum size of 100 MB. ZIP files can contain up to 10 files. Overall, you can upload a total of 10 files in any format. This update is part of Google's continuous efforts to improve its AI-powered products and services.
+The Gemini app supports uploading one code folder or one GitHub repository with up to 5,000 files, and A maximum size of 100 MB. ZIP files can contain up to 10 files. Overall, you can upload a total of 10 files in any format. This update is part of Google's continuous efforts to improve its AI-powered products and services.
 
 ## AI Mode in Google Search gets 5 new languages
 ### Search expansion
-Along with the Gemini app update, Google has also expanded its Search's AI Mode to support five new languages: Hindi, Arabic, Brazilian Portuguese, Japanese, and Korean. This comes with the integration of Gemini 2.5 into Search. The company said in a blog post that this expansion will allow more people to use AI Mode to ask complex questions in their preferred language, while exploring the web more deeply.
+Along with the Gemini app update, Google has also expanded its Search's AI Mode to support five new languages: Hindi, Indonesian, Brazilian Portuguese, Japanese, and Korean. This comes with the integration of Gemini 2.5 into Search. The company said in a blog post that this expansion will allow more people to use AI Mode to ask complex questions in their preferred language, while exploring the web more deeply.
 
 ## NotebookLM gets new report styles, flashcards, quizzes
 ### Software update

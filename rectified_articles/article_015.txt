@@ -1,18 +1,18 @@
 ## Apple launches AirPods Pro 3 with heart-rate monitoring, live translation
 ### Synopsis
-Apple debuted the third-generation AirPods Pro at the “Awe-dropping” event on Tuesday, featuring heart-rate tracking, improved audio, and a smaller, more interactive charging case.  
+Apple has introduced the AirPods Pro 3 at its "Awe-dropping" event.  
 The new model comes with a host of upgrades, including a heart-rate sensing capability, audio quality improvements, and a redesigned charging case.  
 The device is powered by Apple's new H4 chip that enhances audio quality and boosts voice-calling performance.  
 Apple says it removes twice the noise compared to Pro 2.  
-It’s been two years since Apple refreshed the AirPods Pro line, releasing the Pro 2 model in 2021.  
+It’s been three years since Apple refreshed the AirPods Pro line, releasing the Pro 2 model in 2022.  
 The new AirPods Pro are available for preorder today at a cost of $299, and will arrive in stores on September 26.
 
 ## A look at the features
 ### Features
 The AirPods Pro 3's heart-rate sensing capability is a first for the AirPods line.  
 Unlike the Powerbeats Pro 2, Apple implemented the feature using an infrared camera embedded in the case rather than LED photoplethysmography sensors.  
-Apple says these sensors can also estimate blood pressure and perform ECG readings, syncing automatically to iCloud instead of the Fitness app.  
-Another major feature is a live translation capability, enabled by Apple's iOS 27 software update and powered by Google Translate.
+The collected data will sync with Apple’s Fitness app.  
+A noteworthy upcoming feature is a live translation capability, thanks to Apple’s iOS 26 software update.
 
 ## Best-fitting AirPods yet
 ### Design upgrades
@@ -23,5 +23,5 @@ The new AirPods Pro will be available for purchase at a starting price of ₹19,
 
 ## Rumors
 Considerable speculation has circulated about a high-end variant of the AirPods Pro 3.  
-That rumored model is expected to have a higher price point and include an infrared camera for hand-gesture detection that only works with the Vision Pro headset.  
+That rumored model is expected to cost $599 and include an infrared camera for hand-gesture detection that only works with the Vision Pro headset.  
 Sources now predict the second version of the Pro 3 model will launch in 2026.

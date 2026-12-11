@@ -1,6 +1,6 @@
 ## WhatsApp now lets you share Live Photos in original format
 ### Synopsis
-WhatsApp has started rolling out a new feature that allows users to share Live Photos in their original format. The update, which is available for testers using the latest version of WhatsApp beta for iOS from the TestFlight app, will be expanded to more users in the coming weeks. The feature is compatible with WhatsApp beta for iOS 25.24.10.70 and some users of the stable release on App Store can also try it out.
+WhatsApp has started rolling out a new feature that allows users to share Live Photos in their original format. The update, which is available for testers using the latest version of WhatsApp beta for iOS from the TestFlight app, will be expanded to more users in the coming weeks. The feature is compatible with WhatsApp beta for iOS 25.24.10.72 and some users of the stable release on App Store can also try it out.
 
 ## iOS users can now share Live Photos natively
 ### Feature details

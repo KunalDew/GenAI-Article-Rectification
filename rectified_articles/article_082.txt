@@ -1,6 +1,6 @@
 ## You can now bookmark your favorite posts on Bluesky
 ### Synopsis
-Bluesky, the popular social networking platform, has added a new feature called "Saved Posts." The feature is accessible through a new bookmark icon under each post, next to the heart for favoriting. Once saved, users can view their posts at any time from a new "Saved" section in the app's main navigation.
+Bluesky, the popular social networking platform, has added a new addition, which it calls Saved Posts. The feature is accessible through a new bookmark icon under each post, next to the heart for favoriting. Once saved, users can view their posts at any time from a new "Saved" section in the app's main navigation.
 
 ## The feature offers a private alternative to liking posts
 ### User benefits
